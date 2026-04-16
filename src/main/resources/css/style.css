@@ -1,0 +1,49 @@
+/* IPL Statistics App - Global Styles */
+
+.table-view {
+    -fx-background-color: #1a1f4e;
+    -fx-border-color: #2a2f5e;
+}
+.table-view .column-header-background {
+    -fx-background-color: #0a0e27;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #00d4ff;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+.table-view .table-row-cell {
+    -fx-background-color: #1a1f4e;
+    -fx-border-color: #2a2f5e;
+}
+.table-view .table-row-cell:selected {
+    -fx-background-color: #2a3f7e;
+}
+.table-view .table-cell {
+    -fx-text-fill: #e0e0e0;
+    -fx-alignment: CENTER;
+}
+.scroll-pane {
+    -fx-background: #0f1535;
+    -fx-background-color: #0f1535;
+}
+.scroll-pane .viewport {
+    -fx-background-color: #0f1535;
+}
+.scroll-bar {
+    -fx-background-color: #0a0e27;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #2a2f5e;
+    -fx-background-radius: 5;
+}
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #1a1f4e;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: #1a1f4e;
+}
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #2a3f7e;
+}
